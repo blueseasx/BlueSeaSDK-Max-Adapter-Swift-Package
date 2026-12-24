@@ -18,7 +18,7 @@ let package = Package(
         // Dependencies declare other packages that this package depends on.
         .package(
             url: "https://github.com/blueseasx/BlueSeaSDK-Swift-Package.git",
-            exact: "1.9.1"
+            exact: "1.10.1"
         ),
         .package(
             url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", 
@@ -39,8 +39,8 @@ let package = Package(
             ),
             .binaryTarget(
                 name: "BlueSeaMaxAdapter",
-                url: "https://sdk.cdn.blueseasx.com/ios/V1.9.1/2026101000/adapter-V1.9.1.0/BlueSeaMaxAdapter.xcframework.zip",
-                checksum: "6ca600ce77162231596af571dafa328eb2c7b01ee2647527a1d17ced12bb70d8"
+                url: "https://sdk.cdn.blueseasx.com/ios/V1.10.1/adapter-V1.10.1.0/BlueSeaMaxAdapter.xcframework.zip",
+                checksum: "876a0444e72f86e693cb770fca7a544ef30600a92c2df009a65299768f88d454"
             ),
         ]
 )
